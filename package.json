@@ -1,0 +1,9 @@
+{
+  "name": "verso-digital-agency",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Verso — Digital agency website. Built with Nuxt 3 + Vue + TypeScript.",
+  "scripts": { "dev": "nuxt dev", "build": "nuxt build", "generate": "nuxt generate", "preview": "nuxt preview", "type-check": "nuxt typecheck" },
+  "dependencies": { "nuxt": "^3.12.2", "vue": "^3.4.31" },
+  "devDependencies": { "@nuxt/eslint-config": "^0.3.13", "typescript": "^5.5.3" }
+}
