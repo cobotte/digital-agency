@@ -6,6 +6,32 @@
         <div class="image-wrapper">
           <img :src="work.img.startsWith('http') ? work.img : `${useRuntimeConfig().app.baseURL}${work.img.replace(/^\//, '')}`" :alt="work.title" />
         </div>
+
+        <!-- Project Metadata Details Card -->
+        <div class="project-meta-card">
+          <div class="meta-row">
+            <span class="meta-label">Client</span>
+            <span class="meta-val">{{ work.client }}</span>
+          </div>
+          <div class="meta-row">
+            <span class="meta-label">Industry</span>
+            <span class="meta-val">{{ work.industry }}</span>
+          </div>
+          <div class="meta-row">
+            <span class="meta-label">Timeline</span>
+            <span class="meta-val">{{ work.timeline }}</span>
+          </div>
+          <div class="meta-row">
+            <span class="meta-label">Stack</span>
+            <div class="meta-tags">
+              <span v-for="tech in work.stack" :key="tech" class="tech-tag">{{ tech }}</span>
+            </div>
+          </div>
+          <div class="meta-row impact-row">
+            <span class="meta-label">Outcome</span>
+            <span class="meta-val impact-val">{{ work.impact }}</span>
+          </div>
+        </div>
       </aside>
 
       <!-- Right Column: Case Details & Narrative -->
@@ -34,7 +60,7 @@
         <section class="narrative">
           <div class="narrative-block">
             <h2>Project Focus</h2>
-            <p>We tightened the brand signal, simplified decision paths, and designed the interface language to feel authored instead of template-driven. By crafting bespoke components and establishing an editorial type hierarchy, we brought the digital experience closer to the physical brand values.</p>
+            <p>{{ work.focus }}</p>
           </div>
 
           <div class="cta-block">
@@ -69,9 +95,7 @@ useSeoMeta({
 
 <style scoped>
 .page {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 8rem 2rem 4rem;
+  padding: 8rem 4rem 4rem;
   background: var(--bg);
   min-height: 100vh;
 }
@@ -86,9 +110,8 @@ useSeoMeta({
   top: 7.5rem;
 }
 .image-wrapper {
-  max-width: 440px;
   width: 100%;
-  border-radius: 1.5rem;
+  border-radius: 0;
   overflow: hidden;
   border: 1px solid var(--border);
   box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
@@ -99,6 +122,72 @@ useSeoMeta({
   width: 100%;
   height: auto;
   display: block;
+}
+.project-meta-card {
+  width: 100%;
+  margin-top: 1.8rem;
+  padding: 1.6rem;
+  background: rgba(255, 255, 255, 0.015);
+  border: 1px solid var(--border);
+  border-radius: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(10px);
+}
+.meta-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-bottom: 0.7rem;
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.06);
+}
+.meta-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+.meta-label {
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  font-weight: 600;
+}
+.meta-val {
+  font-size: 0.78rem;
+  color: var(--text);
+  font-weight: 500;
+  text-align: right;
+}
+.meta-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  justify-content: flex-end;
+  max-width: 75%;
+}
+.tech-tag {
+  font-size: 0.65rem;
+  padding: 0.15rem 0.5rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 0;
+  color: var(--muted);
+  font-weight: 500;
+}
+.impact-row {
+  background: rgba(0, 229, 153, 0.02);
+  border: 1px solid rgba(0, 229, 153, 0.12);
+  border-radius: 0;
+  padding: 0.8rem 1rem;
+  margin-top: 0.2rem;
+  justify-content: space-between;
+  align-items: center;
+}
+.impact-val {
+  color: var(--accent);
+  font-weight: 700;
 }
 .content-column {
   display: flex;
@@ -201,7 +290,7 @@ h1 {
   align-items: center;
   justify-content: center;
   padding: 0.9rem 2rem;
-  border-radius: 999px;
+  border-radius: 0;
   border: 1px solid rgba(0, 229, 153, 0.4);
   background: rgba(0, 229, 153, 0.08);
   color: var(--accent);
@@ -233,7 +322,7 @@ h1 {
   }
   .image-wrapper {
     max-width: 100%;
-    border-radius: 1.25rem;
+    border-radius: 0;
   }
   .content-column {
     gap: 2.2rem;

@@ -10,7 +10,7 @@
   --accent: #00e599; /* premium mint emerald */
   --border: rgba(255, 255, 255, 0.08);
   --ease: .25s cubic-bezier(0.16, 1, 0.3, 1);
-  --radius: 2px;
+  --radius: 0px;
   --font-serif: 'Syne', sans-serif;
   --font-sans: 'Inter', system-ui, sans-serif;
 }
@@ -27,7 +27,7 @@ html { scroll-behavior: smooth; }
 }
 ::-webkit-scrollbar-thumb {
   background: var(--surface-alt);
-  border-radius: 4px;
+  border-radius: 0px;
   border: 2px solid var(--bg);
 }
 ::-webkit-scrollbar-thumb:hover {

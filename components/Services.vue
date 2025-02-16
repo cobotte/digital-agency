@@ -27,7 +27,7 @@ const services = [
 .header { margin-bottom: 4rem; text-align: center; }
 .header h2 { font-family: var(--font-serif); font-size: clamp(2rem, 3.5vw, 2.8rem); font-weight: 800; color: var(--text); text-transform: uppercase; }
 .sub { font-size: 0.88rem; color: var(--muted); max-width: 480px; margin: 0.5rem auto 0; }
-.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; max-width: 1100px; margin: 0 auto; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
 .card {
   background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius);
   padding: 2.5rem; display: flex; flex-direction: column; transition: border-color 0.25s var(--ease);

@@ -29,11 +29,11 @@ import { works } from '../../data/works'
 .hero-section { padding: 4rem; text-align: center; }
 .hero-section h1 { font-family: var(--font-serif); font-size: 3rem; color: var(--text); font-weight: 800; text-transform: uppercase; margin-bottom: 0.5rem; }
 .hero-section p { font-size: 0.95rem; color: var(--muted); }
-.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3rem; padding: 4rem 2rem; max-width: 1280px; margin: 0 auto; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3rem; padding: 4rem 4rem; }
 .card {
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 2rem;
+  border-radius: 0;
   padding: 1.5rem;
   display: flex;
   flex-direction: column;
@@ -45,7 +45,7 @@ import { works } from '../../data/works'
   border-color: rgba(0, 229, 153, 0.3);
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
 }
-.img-wrap { position: relative; aspect-ratio: 16/10; background: var(--surface-alt); border-radius: 1.25rem; overflow: hidden; }
+.img-wrap { position: relative; aspect-ratio: 16/10; background: var(--surface-alt); border-radius: 0; overflow: hidden; }
 .img-wrap img { width: 100%; height: 100%; object-fit: cover; }
 .category-label { font-size: 0.72rem; color: var(--accent); text-transform: uppercase; letter-spacing: 0.15em; margin-bottom: 0.6rem; display: block; font-weight: 600; }
 .body { display: flex; flex-direction: column; flex-grow: 1; padding: 0.5rem; }
@@ -57,7 +57,7 @@ import { works } from '../../data/works'
   width: fit-content;
   margin-top: 1.4rem;
   padding: 0.8rem 1.4rem;
-  border-radius: 999px;
+  border-radius: 0;
   border: 1px solid rgba(0, 229, 153, 0.3);
   background: rgba(0, 229, 153, 0.08);
   color: var(--accent);

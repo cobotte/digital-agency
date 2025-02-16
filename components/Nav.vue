@@ -55,7 +55,7 @@ onBeforeUnmount(() => {
 .cta {
   font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase;
   background: rgba(0, 229, 153, 0.1); color: var(--accent);
-  padding: 0.6rem 1.4rem; border-radius: 999px;
+  padding: 0.6rem 1.4rem; border-radius: 0;
   border: 1px solid rgba(0, 229, 153, 0.35);
   font-weight: 700;
   box-shadow: inset 0 0 0 1px rgba(0, 229, 153, 0.08);

@@ -16,7 +16,7 @@ const year = new Date().getFullYear()
 
 <style scoped>
 .footer {
-  padding: 3rem 4rem; border-top: 1px solid var(--border);
+  padding: 1.5rem 4rem; border-top: 1px solid var(--border);
   display: flex; align-items: center; justify-content: space-between;
   flex-wrap: wrap; gap: 1.5rem; background: var(--bg);
 }
@@ -27,7 +27,7 @@ const year = new Date().getFullYear()
 .copy { font-size: 0.72rem; color: var(--muted); }
 
 @media (max-width: 768px) {
-  .footer { padding: 2rem 1.5rem; flex-direction: column; text-align: center; }
+  .footer { padding: 1rem 1.5rem; flex-direction: column; text-align: center; }
   .links { justify-content: center; }
 }
 </style>

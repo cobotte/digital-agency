@@ -56,7 +56,7 @@ const handleSubmit = async () => {
   errorMsg.value = ''
   
   try {
-    const response = await $fetch('/api/contact', {
+    const response = await $fetch<{ success: boolean }>('/api/contact', {
       method: 'POST',
       body: {
         name: name.value,
